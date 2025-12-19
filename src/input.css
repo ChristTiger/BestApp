@@ -1,0 +1,64 @@
+/* ==========================================
+   POLICES PERSONNALISÉES
+   ========================================== */
+
+/* Tangerine - Police calligraphique élégante */
+@font-face {
+  font-family: 'Tangerine';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/tangerine/Tangerine-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Tangerine';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../fonts/tangerine/Tangerine-Bold.ttf') format('truetype');
+}
+
+/* Coplette - Police sans-serif moderne */
+@font-face {
+  font-family: 'Coplette';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/coplette/Coplette-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Coplette';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('../fonts/coplette/Coplette-Light.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Coplette';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../fonts/coplette/Coplette-Bold.ttf') format('truetype');
+}
+
+/* ==========================================
+   TAILWIND DIRECTIVES
+   ========================================== */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================
+   STYLES DE BASE PERSONNALISÉS
+   ========================================== */
+
+@layer base {
+  /* Appliquer Coplette par défaut au body */
+  body {
+    @apply font-coplette;
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@fontsource/roboto": "^5.2.9",
+    "@tailwindcss/cli": "^4.1.18",
+    "tailwindcss": "^4.1.18"
+  }
+}
